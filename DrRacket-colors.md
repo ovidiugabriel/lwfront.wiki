@@ -1,0 +1,10 @@
+* Symbol: #627395
+* Keyword: #B78A3C
+* Comment: #474747
+* String: #8E9C6A
+* Text: #8491A3
+* Constant: #C3543B
+* #:Keyword: #F8ED97
+* Parenthesis: #772277
+* Error: #FE0000
+* Other: #8491A3
