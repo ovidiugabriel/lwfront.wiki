@@ -26,3 +26,13 @@ If applied on a `%list` it must always return `list`.
 Ref: [wolfram:Head](https://reference.wolfram.com/language/ref/Head.html)
 
 ## %tail
+
+## %apply
+```
+(%apply f expr)
+```
+Replaces the head of `expr` by `f`.
+
+Apply works with any head, not just List.
+
+Ref: [wolfram:Apply](https://reference.wolfram.com/language/ref/Apply.html)
