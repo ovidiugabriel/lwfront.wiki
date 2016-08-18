@@ -20,4 +20,6 @@ Alias `Identity` (function)
 Gives the head of `expr`.
 If applied on a `%list` it must always return `list`.
 
+[wolfram:Head](https://reference.wolfram.com/language/ref/Head.html)
+
 ## %tail
