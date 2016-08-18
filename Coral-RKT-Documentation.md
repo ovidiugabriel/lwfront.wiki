@@ -7,6 +7,7 @@ Identity operator.
 
 Alias `Identity` (function)
 
+Ref: [wolfram:Identity](https://reference.wolfram.com/language/ref/Identity.html)
 ## %list
 ```
 (%list ...)
